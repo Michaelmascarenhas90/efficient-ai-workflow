@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fluxo IA Eficiente"
+  short_description: "Economiza contexto sem perder qualidade"
+  default_prompt: "Use $efficient-ai-workflow para executar esta tarefa com contexto enxuto e validação proporcional ao risco."

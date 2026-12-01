@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "efficient-ai-workflow",
+  "version": "0.1.0",
+  "description": "Diretrizes para executar tarefas técnicas com contexto enxuto, validação proporcional ao risco e extração limpa de PDFs.",
+  "author": {
+    "name": "Michael Mascarenhas",
+    "url": "https://github.com/Michaelmascarenhas90"
+  },
+  "homepage": "https://github.com/Michaelmascarenhas90/efficient-ai-workflow",
+  "repository": "https://github.com/Michaelmascarenhas90/efficient-ai-workflow",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "token-efficiency",
+    "pdf",
+    "agent-skills"
+  ]
+}
